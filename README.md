@@ -12,6 +12,12 @@ Autoclicker para Minecraft (Bedrock e Java). Grátis: não precisa de chave nem 
 
 Os arquivos `.sig` da release são usados pela atualização automática; não precisa baixar.
 
+**Deixe o .exe numa pasta sua** (Downloads, Área de Trabalho, Documentos...). Em "Arquivos de Programas" o Windows não deixa o clicker se atualizar sozinho.
+
+**Tem uma versão antiga que pede chave de licença?** Ela não consegue se atualizar sozinha sem a chave: baixe a versão nova aqui em [Releases](../../releases/latest) e use no lugar dela. As suas configurações continuam.
+
+**Abriu de novo e nada apareceu?** O clicker já estava aberto (talvez escondido com Ctrl+F12): abrir de novo traz a janela de volta.
+
 ## O que tem
 
 - **Tipos de clique:** Jitter, Butterfly, Personalizado (com CPS inicial e quedas), Gravador e CPS constante. A velocidade varia a cada clique dentro da sua faixa, como uma mão de verdade. Funcionam no botão esquerdo e no direito.
