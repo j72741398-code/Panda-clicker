@@ -5,8 +5,10 @@ Autoclicker para Minecraft (Bedrock e Java). Grátis: não precisa de chave nem 
 ## Baixar
 
 1. Vá em **[Releases](../../releases/latest)** e baixe um dos dois:
-   - **`PandaClicker.exe`** (63 MB): abre em qualquer Windows 10/11, sem instalar nada.
-   - **`PandaClicker.small.exe`** (4 MB): o mesmo clicker, menor, mas precisa do [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) (ou mais novo) instalado. Sem ele, o Windows avisa e mostra onde baixar.
+   - **`PandaClicker.exe`** (63 MB): abre em qualquer Windows 10/11 de 64 bits, sem instalar nada.
+   - **`PandaClicker.small.exe`** (4 MB): o mesmo clicker, menor, mas precisa do [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) **x64** (ou mais novo) instalado. Sem ele, o Windows avisa e mostra onde baixar.
+
+   Os dois são para Windows de 64 bits (x64); Windows de 32 bits não abre. Todo Windows 11 é de 64 bits; no Windows 10, veja em Configurações → Sistema → Sobre → Tipo de sistema.
 2. Abra o arquivo. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
 3. Pronto. As próximas versões chegam sozinhas: o clicker se atualiza quando você não está jogando nem clicando, e só instala versões assinadas.
 
