@@ -1,21 +1,25 @@
 # 🐼 Panda Clicker
 
-Autoclicker para Minecraft (Bedrock e Java).
+Autoclicker para Minecraft (Bedrock e Java). Grátis: não precisa de chave nem de conta.
 
 ## Baixar
 
-1. Vá em **[Releases](../../releases/latest)** e baixe o `PandaClicker.exe`.
+1. Vá em **[Releases](../../releases/latest)** e baixe um dos dois:
+   - **`PandaClicker.exe`** (63 MB): abre em qualquer Windows 10/11, sem instalar nada.
+   - **`PandaClicker.small.exe`** (4 MB): o mesmo clicker, menor, mas precisa do [.NET Desktop Runtime 10](https://dotnet.microsoft.com/download/dotnet/10.0) (ou mais novo) instalado. Sem ele, o Windows avisa e mostra onde baixar.
 2. Abra o arquivo. Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo**.
-3. Cole a sua chave de licença (`PANDA-XXXXX-XXXXX-XXXXX-XXXXX`) e clique em **Ativar**. Cada chave vale para 1 PC.
-4. Pronto. As próximas versões chegam sozinhas: o clicker se atualiza quando você não está jogando nem clicando.
+3. Pronto. As próximas versões chegam sozinhas: o clicker se atualiza quando você não está jogando nem clicando, e só instala versões assinadas.
+
+Os arquivos `.sig` da release são usados pela atualização automática; não precisa baixar.
 
 ## O que tem
 
-- **Tipos de clique:** Jitter, Butterfly, Personalizado, Gravador e CPS constante. Funcionam no botão esquerdo e no direito.
+- **Tipos de clique:** Jitter, Butterfly, Personalizado (com CPS inicial e quedas), Gravador e CPS constante. A velocidade varia a cada clique dentro da sua faixa, como uma mão de verdade. Funcionam no botão esquerdo e no direito.
 - **Botão direito livre:** escolha outra tecla para o clique direito automático. Assim você continua comendo e colocando blocos normalmente.
-- **Quebrar blocos:** segura o botão sozinho quando a mira está num bloco.
+- **Quebrar blocos (só Bedrock):** com o clicker ligado, segura o botão sozinho quando a mira está num bloco e volta a clicar na hora quando a mira vai para um jogador. No Java essa opção não faz nada.
+- **Modo Segurar, Preparar, clicar no inventário e só nos slots** que você escolher.
+- **Gravador:** grave o seu próprio jeito de clicar e use como tipo de clique; compartilhe a gravação com os amigos.
 - **Som de clique:** gravações reais de jitter e butterfly, ou o seu próprio .wav.
-- **Configs:** salve os seus, troque com uma tecla até no meio do jogo e passe para os amigos com um código.
-- **Teste de CPS:** meça o seu próprio CPS em 5 ou 10 segundos.
+- **Configs:** salve as suas e passe para os amigos com um código (Configs → Importar aceita configs e gravações).
 - **Discord RPC:** mostra no seu Discord que você está usando o Panda Clicker, com o seu CPS.
 - **6 idiomas:** português, English, español, français, 中文 e हिन्दी.
